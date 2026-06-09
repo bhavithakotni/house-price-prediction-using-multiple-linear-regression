@@ -2,6 +2,14 @@
 __pycache__/
 *.py[codz]
 *$py.class
+artifacts/
+*.csv
+*.zip
+*.pkl
+venv/
+logs/
+
+For your pr
 
 # C extensions
 *.so
